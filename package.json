@@ -1,0 +1,27 @@
+{
+  "name": "ryan-hoang-portfolio",
+  "version": "1.0.0",
+  "description": "Ryan Ho's Full Stack Developer Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "dev": "live-server --port=3000 --open=/",
+    "build": "node build.js",
+    "clean": "rm -rf dist",
+    "preview": "npm run build && npx serve dist",
+    "deploy": "npm run build && netlify deploy --prod --dir=dist",
+    "deploy:preview": "npm run build && netlify deploy --dir=dist"
+  },
+  "keywords": [
+    "portfolio",
+    "web-development",
+    "full-stack",
+    "responsive-design",
+    "netlify"
+  ],
+  "author": "Ryan Ho",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "netlify-cli": "^17.0.0"
+  }
+}
